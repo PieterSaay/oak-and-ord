@@ -16,7 +16,7 @@ Online furniture shop front: product grid, category filter, wishlist and cart. I
 - Use the `oak-*` colours from `tailwind.config.js` instead of new colour values.
 
 ## Deployment
-A push to `main` publishes to GitHub Pages. `base` in `vite.config.js` must match the repo name (`/oak-and-ord/`).
+Every push builds the site on GitHub. A push to `main` also publishes it to GitHub Pages. `base` in `vite.config.js` must match the repo name (`/oak-and-ord/`).
 
 ## Gotchas
 - The cart and wishlist are only in memory, so a refresh clears them.
